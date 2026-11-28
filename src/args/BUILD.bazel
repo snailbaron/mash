@@ -1,0 +1,9 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
+
+cc_library(
+    name = "args",
+    srcs = ["args.cpp"],
+    hdrs = ["args.hpp"],
+    includes = ["."],
+    visibility = ["//:__subpackages__"],
+)
