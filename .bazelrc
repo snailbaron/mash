@@ -2,4 +2,6 @@ common --registry=https://raw.githubusercontent.com/snailbaron/registry/main
 common --registry=https://bcr.bazel.build
 
 build --compilation_mode=dbg
+
+build --copt=-fdiagnostics-color
 build --cxxopt=-std=c++26
