@@ -1,0 +1,10 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
+
+cc_library(
+    name = "echo",
+    srcs = ["echo.cpp"],
+    hdrs = ["echo.hpp"],
+    includes = ["."],
+    visibility = ["//:__subpackages__"],
+    deps = ["//deps/pipewire"],
+)

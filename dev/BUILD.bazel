@@ -4,6 +4,7 @@ compilation_database(
     name = "db",
     srcs = [
         "//src/args",
+        "//src/echo",
         "//src/exp",
     ],
 )
